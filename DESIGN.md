@@ -52,3 +52,11 @@ shadow: "rgba(0,0,0,0.02) 0 0 0 1px, rgba(0,0,0,0.04) 0 2px 6px, rgba(0,0,0,0.1)
 - Marketing hero scales display type up to ~56px / 600 with -0.03em tracking — DESIGN.md allows changing sizes, not colours/type family.
 - Layout of the hero follows a split "text left, large rounded photo right" structure (Dribbble reference: "Dr. Rowan — Nutritionist Website Template", Mehmet Kırlangıç) — structure only, no copied assets.
 - Motion: calm and short. Fade + 16px rise on scroll, 600ms, ease-out cubic-bezier(.2,.7,.2,1), 80ms stagger. Hover = the one shadow tier + 2px lift. Everything off under `prefers-reduced-motion`.
+
+
+## v3 (dez 2026) — current
+- **Palette:** Aubergine #2A0E24 · raspberry #D1205E · white. No beige, cream or pastel backgrounds.
+- **Typography:** Italiana (display) + Manrope.
+- **Slogan policy:** only the client's own words from Instagram. None on Instagram → factual headline "Saúde da mulher & nutrição desportiva" (from her bio).
+- Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
+- Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
