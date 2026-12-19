@@ -405,6 +405,7 @@ footer{background:var(--aub);color:#C9A9BE;border-top:0}footer .foot h4,footer .
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  setTimeout(() => document.querySelectorAll('.hero .reveal, .finder').forEach(el => el.classList.add('in')), 1500);
 
   // Hairline under the nav after scrolling
   const nav = document.getElementById('nav');
