@@ -60,3 +60,9 @@ shadow: "rgba(0,0,0,0.02) 0 0 0 1px, rgba(0,0,0,0.04) 0 2px 6px, rgba(0,0,0,0.1)
 - **Slogan policy:** only the client's own words from Instagram. None on Instagram → factual headline "Saúde da mulher & nutrição desportiva" (from her bio).
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — Instagram colours, current
+- **Palette (from @samlanutri):** olive #404F24 / deep olive #2E3A18 (her post typography and border) · tulip raspberry #D1205E / #FF5C93 (the 🌷 in her bio) · white. Replaces aubergine.
+- Typography, layout and slogan policy unchanged from v3.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; the inline IntersectionObserver reveals already animate transform/opacity only.
